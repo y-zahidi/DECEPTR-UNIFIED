@@ -1,6 +1,4 @@
-[![DECEPTR-UNIFIED — cyberdeception to defensive decision](assets/deceptr-case-study-hero.png)](docs/architecture-unifiee.md)
-
-# DECEPTR-UNIFIED
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/zellige/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/banner-dark.svg"><img src="assets/zellige/banner-light.svg" width="100%" alt="DECEPTR-UNIFIED. One architecture linking decoys, forensics, and threat intelligence. Cyberdeception, DFIR, OpenCTI."></picture>
 
 **Cyberdeception · DFIR · threat-intelligence correlation · authorized attack validation**
 
@@ -10,8 +8,6 @@ DECEPTR-UNIFIED is a validation-driven security platform design that connects de
 
 [Architecture](docs/architecture-unifiee.md) · [Security policy](SECURITY.md) · [Configuration examples](config) · [Report an issue](../../issues)
 
----
-
 ## The defensive feedback loop
 
 | 1 · Deceive | 2 · Observe | 3 · Correlate | 4 · Validate | 5 · Harden |
@@ -19,8 +15,6 @@ DECEPTR-UNIFIED is a validation-driven security platform design that connects de
 | Present controlled decoys, canaries, and breadcrumbs. | Capture high-signal interaction and telemetry. | Enrich events with DFIR and CTI context. | Reproduce authorized scenarios with controlled emulation. | Improve the response logic and re-test the result. |
 
 The project is designed to answer a practical question: **when a decoy or monitored asset is touched, can the system produce contextual evidence that an analyst can trust and act on?**
-
----
 
 ## Public case-study evidence
 
@@ -37,8 +31,6 @@ This is a **defensive validation pattern**, not a guide for attacking third-part
 | Detection pipeline | Normalization, enrichment, correlation, risk scoring, alerting, and response design. |
 | DFIR / CTI integration | Offline forensic collection, shared alert/IOC concepts, and OpenCTI correlation architecture. |
 | Safety boundary | Sanitized examples only; no secrets, production topology, or full implementation source. |
-
----
 
 ## Architecture at a glance
 
@@ -62,8 +54,6 @@ The detailed architecture joins five responsibilities: **deception**, **collecti
 | CTI | Correlate indicators and techniques with campaign-level context. |
 | Validation | Exercise the defensive path through controlled ATT&CK-aligned scenarios. |
 
----
-
 ## What this public repository contains
 
 | Included | Intentionally excluded |
@@ -73,21 +63,15 @@ The detailed architecture joins five responsibilities: **deception**, **collecti
 | Security policy, issue templates, and contribution workflow | Privileged orchestration and operational deployment details |
 | Representative design decisions and validation context | Any sensitive material from third parties or personal environments |
 
----
-
 ## Technology landscape
 
 The documented design brings together **FastAPI**, **Docker**, **OpenCTI**, **Elastic Stack components**, **Velociraptor**, **CALDERA**, **atomic testing**, and deception tooling such as **Cowrie** and **Dionaea**. Each component has a specific role in the defensive loop; the project is not a collection of tools presented without context.
-
----
 
 ## Responsible use
 
 > **Responsible use:** The project is for authorized security research, cyber-range learning, CTF environments, and defensive validation. Do not use its concepts, configurations, or documentation to target systems you do not own or lack explicit permission to test.
 
 Please report security concerns through the repository’s [security policy](SECURITY.md). For technical context, begin with the [architecture dossier](docs/architecture-unifiee.md).
-
----
 
 ## Roadmap
 
@@ -101,3 +85,7 @@ Please report security concerns through the repository’s [security policy](SEC
 **Yassir Zahidi** — Adversary-informed security builder focused on cyberdeception, detection engineering, DFIR, and authorized security testing.
 
 [Portfolio](https://y-zahidi.github.io) · [LinkedIn](https://www.linkedin.com/in/yassir-zahidi/) · [GitHub](https://github.com/y-zahidi)
+
+---
+
+<sub>**More security work:** [home-lab-siem](https://github.com/y-zahidi/home-lab-siem) · [plsql-siem-database](https://github.com/y-zahidi/plsql-siem-database) · [ctf-writeups](https://github.com/y-zahidi/ctf-writeups) · [pentest-cheatsheet](https://github.com/y-zahidi/pentest-cheatsheet) · [everything else](https://github.com/y-zahidi)</sub>

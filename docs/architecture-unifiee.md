@@ -83,7 +83,7 @@ flowchart TB
 ### 3.1 Honeypots passifs (existants)
 - **Cowrie** (SSH:2222, Telnet:2223) — shell interactif, capture credentials + commands
 - **Dionaea** (SMB:1445, FTP:2121, HTTP:8081, MySQL:13306) — capture malwares
-- **Web Honeypot Flask** (:8082) — faux portail intranet Chambre des Représentants
+- **Web Honeypot Flask** (:8082) — faux portail intranet fictif
 
 ### 3.2 Déception active (NOUVEAU)
 
@@ -169,8 +169,10 @@ OpenCTI s'ajoute comme **couche supérieure** (à côté de VirusTotal/AbuseIPDB
 
 ## 9. Démarrage
 
+> Ces commandes concernent le dépôt privé. Les dossiers `deception/`, `dfir/`, `attacker/`, `opencti/` et `bridge/` ne sont pas publiés ici.
+
 ```powershell
-cd D:\assir\Ismagi\DECEPTR-UNIFIED
+cd DECEPTR-UNIFIED
 
 # Stack principale (deception + collecte + API + dashboard)
 powershell -ExecutionPolicy Bypass -File .\start.ps1
