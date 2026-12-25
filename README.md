@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/zellige/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/banner-dark.svg"><img src="assets/zellige/banner-light.svg" width="100%" alt="DECEPTR-UNIFIED. One architecture linking decoys, forensics, and threat intelligence. Cyberdeception, DFIR, OpenCTI."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/map/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/map/banner-dark.svg"><img src="assets/map/banner-light.svg" width="100%" alt="DECEPTR-UNIFIED. One architecture linking decoys, forensics, and threat intelligence. Cyberdeception, DFIR, OpenCTI."></picture>
 
 **Cyberdeception · DFIR · threat-intelligence correlation · authorized attack validation**
 
